@@ -18,7 +18,7 @@ Verified working on: Python 3.11/12/13 for Windows 11 64-bit, Ubuntu 24.04-LTS, 
 __author__ = 'reuben.brewer'
 __version__ = "Software Revision N, 01/30/2026"
 
-from .LatencyTimerForUSBserial_ReubenPython3 import LatencyTimerForUSBserial_ReubenPython3
+from .LatencyTimerForUSBserial_ReubenPython3 import *
 
 '''
 I need the __init__.py file because the directory has the same name as the Python file that it contains.
